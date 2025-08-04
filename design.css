@@ -1,0 +1,166 @@
+<style>  
+    :root {  
+      --overlay-darkness: rgba(0, 0, 0, 0.5);  
+    }  
+  
+    * {  
+      margin: 0;  
+      padding: 0;  
+      box-sizing: border-box;  
+    }  
+  
+    body, html {  
+      height: 100%;  
+      font-family: Arial, sans-serif;  
+      color: white;  
+      overflow-x: hidden;  
+      background-image: url('bg.gif');   
+      background-size: cover;  
+      background-position: center;  
+      background-repeat: no-repeat;  
+      background-attachment: fixed;  
+    }  
+  
+    .dark-overlay {  
+      position: fixed;  
+      top: 0;  
+      left: 0;  
+      width: 100%;  
+      height: 100%;  
+      background: var(--overlay-darkness);  
+      z-index: -1;  
+    }  
+  
+    nav {  
+      background-color: rgba(0, 0, 0, 0.5);  
+      padding: 1em;  
+      display: flex;  
+      justify-content: space-evenly;  
+      gap: 2em;  
+    }  
+  
+    nav a {  
+      color: white;  
+      text-decoration: none;  
+      font-weight: bold;  
+    }  
+  
+    nav a:hover {  
+      color: #00bfff;  
+    }  
+  
+    section {  
+      padding: 50px;  
+      background-color: rgba(0, 0, 0, 0.5);  
+      margin: 30px;  
+      border-radius: 20px;  
+    }  
+  
+    h2 {  
+      margin-bottom: 20px;  
+      color: #00bfff;  
+    }  
+  
+    .flex-container {  
+      display: flex;  
+      flex-wrap: wrap;  
+      gap: 15px;  
+      justify-content: space-evenly;  
+    }  
+  
+    .task, .photo {  
+      background-color: rgba(0, 0, 0, 0.5);  
+      padding: 20px;  
+      border: 3px solid rgba(255, 255, 255, 0.4);  
+      border-radius: 15px;  
+      width: 300px;  
+      text-align: center;  
+        
+    }  
+  
+    .photo img {  
+      max-width: 100%;  
+      height:180px;  
+      border-radius: 20px;  
+      object-fit:cover;  
+    }  
+  
+    .about-container {  
+      display: flex;  
+      flex-wrap: wrap;  
+      align-items: center;  
+      justify-content: space-between;  
+      gap: 30px;  
+    }  
+  
+    .about-text {  
+      flex: 1;  
+      min-width: 250px;  
+    }  
+  
+    .about-photo {  
+      flex: 1;  
+      max-width: 300px;  
+    }  
+  
+    .about-photo img {  
+      width: 100%;  
+      border-radius: 20px;  
+      border: 3px solid rgba(255, 255, 255, 0.4);  
+        
+    }  
+  
+   
+  
+    .contact-btn:hover {  
+      background-color: #0099cc;  
+    }  
+  
+    footer {  
+      text-align: center;  
+      padding: 20px;  
+      background-color: rgba(0, 0, 0, 0.5);  
+      margin-top: 30px;  
+        
+        
+    }  
+  
+   
+ .task, .photo {  
+  transition: transform 0.3s ease, box-shadow 0.3s ease;  
+}  
+  
+.task:hover, .photo:hover {  
+  transform: scale(1.1);  
+  box-shadow: 0 15px 25px rgba(0, 191, 255, 0.4);  
+  border-color: #00bfff;  
+  background-color: rgba(255, 255, 255, 0.15);  
+  cursor: pointer;  
+}  
+ .contact-box {
+  text-align: center;
+}
+
+.contact-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.contact-item a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-icon {
+  width: 40px;
+  height: auto;
+}
+  </style>  
+
